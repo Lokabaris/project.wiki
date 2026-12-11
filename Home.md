@@ -29,3 +29,5 @@
 - [Non-functional requirements](Non-functional-requirements)
 
 - [Architecture (HLD)](Architecture)
+
+- [WBS (декомпозиция)](WBS)

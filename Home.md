@@ -25,3 +25,5 @@
 ## Выбранная идея
  
 **Visa Guide** — сайт-справочник визовых статусов на GitHub Pages (подробности на странице [Concept](Concept)).
+
+- [Non-functional requirements](Non-functional-requirements)

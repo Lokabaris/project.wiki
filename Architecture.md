@@ -1,9 +1,9 @@
 # Architecture (HLD)
 
 ## Диаграмма
-![HLD](https://raw.githubusercontent.com/<ваш-ник>/project/main/docs/hld.png)
+![HLD](https://raw.githubusercontent.com/Lokabaris/project/main/docs/hld.png)
 
-PlantUML-скрипт: [docs/hld.puml](https://github.com/<ваш-ник>/project/blob/main/docs/hld.puml)
+PlantUML-скрипт: [docs/hld.puml](https://github.com/Lokabaris/project/blob/main/docs/hld.puml)
 
 ## Акторы
 - **Пользователь** — выбирает страны и получает визовый статус.

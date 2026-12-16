@@ -31,3 +31,5 @@
 - [Architecture (HLD)](Architecture)
 
 - [WBS (декомпозиция)](WBS)
+
+- [Estimation — Оценка трудозатрат и расписание проекта](Estimation)

@@ -17,6 +17,7 @@
 | [Development](Development) | Модель жизненного цикла, Scrum, Definition of Done, Kanban-доска и автоматизация |
 | [Requirements](Requirements) | Функциональные требования и сценарии использования |
 | [Testing](Testing) | Результаты тестирования, реестр дефектов и контроль качества |
+| [Analytics](Analytics) | Графики GitHub Insights, автоматизация и итоговые метрики проекта |
  
 ## Эксперты
  

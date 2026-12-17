@@ -10,7 +10,7 @@
 
 ### Полезные ссылки
 
-- [Бюджет проекта — Google Sheets](https://docs.google.com/spreadsheets/d/1FP6TqLKyVgJx5F_JkR_QO8U5ivd1jwpk/edit?usp=sharing&ouid=116115953871476571568&rtpof=true&sd=true)
+- [Бюджет проекта — Google Sheets](https://docs.google.com/spreadsheets/d/1u0rIPOQIWUc5TZhZqOmL5SkVDmu5sgcf_dNCeZw49_4/edit?usp=sharing)
 - [GitHub Project — Visa Reference Board](https://github.com/users/Lokabaris/projects/1)
 - [График трудозатрат по этапам ЖЦ — GitHub Insights](https://github.com/users/Lokabaris/projects/1/insights/1)
 - [Estimation — оценка трудозатрат и расписание проекта](https://github.com/Lokabaris/project/wiki/Estimation)
